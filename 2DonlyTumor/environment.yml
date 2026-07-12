@@ -1,0 +1,28 @@
+name: livertumor-nnunet
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch=2.4.0
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.4  # Compatible with RTX 4070 Ti (Ada Lovelace, sm_89)
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - seaborn
+  - tqdm
+  - SimpleITK
+  - pip:
+      - nnunetv2
+      - nibabel
+      - batchgenerators
+      - medpy
+      - connected-components-3d
+      - acvl-utils

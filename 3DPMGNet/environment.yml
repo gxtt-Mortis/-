@@ -1,0 +1,27 @@
+# 3D-PMGNet LITS Conda 环境配置
+# 用法: conda env create -f environment.yml
+# 激活: conda activate pmgnet_lits
+
+name: pmgnet_lits
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch>=2.0.0
+  - torchvision>=0.15.0
+  - pytorch-cuda=12.4
+  - numpy>=1.24.0
+  - scipy>=1.10.0
+  - matplotlib>=3.7.0
+  - pip:
+      - monai>=1.2.0
+      - SimpleITK>=2.2.0
+      - nibabel>=5.0.0
+      - tqdm>=4.65.0
+      - tensorboard>=2.13.0
+      - timm>=0.9.0
